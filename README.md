@@ -1,5 +1,5 @@
 # 👋 About Me:
-Name: Darii Tyshyna<br><br>I'm a Software Engineering student at Fontys University of Applied Sciences, building toward a career in backend engineering.<br>My experience spans large-scale tooling at ASML, AI-assisted analytics agents with Spring Boot, and FastAPI services for production integrations.<br> <br>I care most about systems that hold up under real conditions - where performance, correctness, and maintainability all have to work together, not just look good in a demo.<br><br>Starting a pre-master's at TU/e this September, and sharpening my fundamentals for backend interviews.
+Name: Darii Tyshyna<br><br>I'm a Software Engineering student at Fontys University of Applied Sciences, building toward a career in backend engineering.<br>My experience spans large-scale tooling at ASML, AI-assisted analytics agents with Spring Boot, and FastAPI services for production integrations.<br> <br>I care most about systems that hold up under real conditions - where performance, correctness, and maintainability all have to work together, not just look good in a demo.
 
 
 ## 🌐 Socials:
