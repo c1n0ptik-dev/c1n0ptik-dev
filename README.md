@@ -7,10 +7,8 @@
  ╚═════╝ ╚═╝╚═╝  ╚═══╝ ╚═════╝ ╚═╝        ╚═╝   ╚═╝╚═╝  ╚═╝
 ```
 
-Backend-focused Software Engineering student at Fontys (Eindhoven).
-I care about systems that hold up under real conditions, not just in a demo.
+Backend engineer · Fontys SWE · TU/e CS pre-master · ex-ASML-intern
 
-**Experience:** ASML (SWE intern, C# / .NET) · Spring Boot analytics agents · FastAPI integrations  
-**Stack:** Java · Spring Boot · Python · FastAPI · C# · .NET · PostgreSQL · Redis
+Java · Spring Boot · Python · FastAPI · C# · .NET · PostgreSQL · Redis
 
 [LinkedIn](https://linkedin.com/in/darii-tyshyna-6621202ba) · [Email](mailto:tishinadariywork@gmail.com)
